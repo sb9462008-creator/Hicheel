@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>Гэрлийн ламп</title>
+  <link rel="stylesheet" href="lamp.css">
+  <script src="lamp.js" defer></script>
+</head>
+<body>
+  <div id="lamp"></div>
+  <button id="switch">Асаах</button>
+  <script>
+    let isOn = false;
+    const lamp = document.getElementById("lamp");
+    const btn = document.getElementById("switch");
+
+    btn.addEventListener("click", () => {
+      isOn = !isOn;
+      lamp.classList.toggle("on", isOn);
+      btn.textContent = isOn ? "Унтраах" : "Асаах";
+    });
+  </script>
+</body>
+</html>

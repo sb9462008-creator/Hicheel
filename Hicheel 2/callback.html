@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Callback Function</title>
+</head>
+<body>
+    <h1>Callback Function</h1>
+    <p>Callback function is a function that is passed as an argument to another function and is executed after the outer function has finished executing.</p>
+    <script>
+        function greet(name, callback) {
+            console.log("Hello " + name);
+            callback();
+        }
+        greet("batnym", function() {
+            console.log("Hello callback !!!");
+        });
+    </script>
+</body>

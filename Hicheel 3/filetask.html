@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сагс Системийн Загвар</title>
+    <script src="filetask.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1> E-Commerce Сагс Системийн Загвар</h1>
+        
+        <div class="main-grid">
+            <div class="section">
+                <h2> Бүтээгдэхүүн</h2>
+                <div id="productsList" class="product-list"></div>
+            </div>
+            <div class="section">
+                <h2> Хэрэглэгчийн Мэдээлэл</h2>
+                <div class="user-info" id="userInfo"></div>
+            </div>
+            <div class="section cart-section">
+                <h2> Сагс</h2>
+                <div class="cart-total">
+                    Нийт үнэ: <span id="totalPrice">0₮</span>
+                </div>
+                <div id="cartItems" class="cart-items">
+                    <div class="empty-message">Сагс хоосон байна</div>
+                </div>
+                <button class="btn-clear" onclick="clearCart()">Сагс Цэвэрлэх</button>
+                <div class="console-output" id="console"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
